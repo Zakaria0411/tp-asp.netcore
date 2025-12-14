@@ -1,0 +1,8 @@
+﻿namespace tp_todos.Enums
+{
+
+    public enum State
+    {
+        TODO = 0, DOING = 1, DONE = 2,
+    }
+}
